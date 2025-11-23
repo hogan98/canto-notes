@@ -1,0 +1,20 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "D:\\Xampp\\php\\php.exe",
+            "args": [
+                "C:\\Users\\REEVER\\projects\\cantoNotes\\artisan",
+                "boost:mcp"
+            ]
+        },
+        "herd": {
+            "command": "D:\\Xampp\\php\\php.exe",
+            "args": [
+                "C:/Users/REEVER/.config/herd/bin/herd-mcp.phar"
+            ],
+            "env": {
+                "SITE_PATH": "C:\\Users\\REEVER\\projects\\cantoNotes"
+            }
+        }
+    }
+}
