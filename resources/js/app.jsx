@@ -10,6 +10,7 @@ import PageContainer from "@/Components/PageContainer.jsx";
 const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
 
 createInertiaApp({
+
     title: (title) => `${title} - ${appName}`,
     resolve: async (name) => {
         const pages = import.meta.glob('./Pages/**/*.jsx');

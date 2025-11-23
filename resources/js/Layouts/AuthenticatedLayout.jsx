@@ -4,6 +4,7 @@ import NavLink from '@/Components/NavLink';
 import ResponsiveNavLink from '@/Components/ResponsiveNavLink';
 import { Link, usePage } from '@inertiajs/react';
 import { useState } from 'react';
+import {navLinks} from "@/config/navLinks.js";
 
 export default function AuthenticatedLayout({ header, children }) {
     const user = usePage().props.auth.user;
@@ -25,12 +26,15 @@ export default function AuthenticatedLayout({ header, children }) {
                             </div>
 
                             <div className="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex ">
-                                <NavLink
-                                    href={route('dashboard')}
-                                    active={route().current('dashboard')}
-                                >
-                                    Dashboard
-                                </NavLink>
+                                {navLinks.map((link) => (
+                                    <NavLink
+                                        key={link.routeName}
+                                        href={route(link.routeName)}
+                                        active={route().current(link.routeName)}
+                                    >
+                                        {link.name}
+                                    </NavLink>
+                                ))}
                             </div>
                         </div>
 
